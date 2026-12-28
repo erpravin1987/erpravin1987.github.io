@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pravin Kashyap — Senior Software Engineer with 12+ years of .NET experience.">
+<title>Pravin Kashyap | Senior .NET Software Engineer</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--cyan:#16a6b6;--ink:#263445;--muted:#64748b;--line:#e4eaf1;--paper:#f3f6fa}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.62}
+.resume{max-width:1120px;margin:36px auto;background:#fff;box-shadow:0 18px 55px rgba(16,36,58,.12);border-radius:18px;overflow:hidden}
+.hero{background:linear-gradient(120deg,#10243a 0%,#174e78 65%,#087e8b 100%);color:#fff;padding:48px 54px;position:relative}
+.hero:after{content:"";position:absolute;width:270px;height:270px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:6%;top:-120px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;color:#9bdde5;font-weight:700}
+.hero h1{font-size:2.65rem;font-weight:800;letter-spacing:-.04em;margin:.35rem 0}
+.hero .role{font-size:1.08rem;color:#d6e9f4;font-weight:600}
+.contact{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;color:#e5f1f7;font-size:.91rem}
+.contact a{color:inherit;text-decoration:none}.contact i{color:#8de0e5;margin-right:7px}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.metric{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:9px 14px;font-size:.86rem}
+.metric strong{color:#fff}
+.content{padding:38px 54px 52px}.section{margin-bottom:34px}
+.section-title{display:flex;align-items:center;gap:12px;margin-bottom:18px;color:var(--navy);font-size:1.12rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.section-title:after{content:"";height:1px;background:var(--line);flex:1}
+.section-title i{color:var(--cyan);font-size:1.18rem}
+.summary{font-size:.98rem;color:#435267}
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.skill{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fbfcfe}
+.skill b{display:block;color:var(--blue);font-size:.83rem;margin-bottom:4px}
+.skill span{font-size:.9rem;color:#435267}
+.timeline{border-left:2px solid #d8e7ef;margin-left:8px;padding-left:25px}
+.job{position:relative;margin-bottom:28px}
+.job:before{content:"";position:absolute;width:12px;height:12px;background:var(--cyan);border:3px solid #e1f5f6;border-radius:50%;left:-32px;top:7px}
+.job-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.job h3{font-size:1.08rem;color:var(--navy);font-weight:800;margin:0}
+.company{font-weight:600;color:var(--blue);font-size:.94rem}
+.date{font-size:.83rem;color:var(--muted);font-weight:700;white-space:nowrap}
+.meta{font-size:.88rem;color:var(--muted);margin:8px 0 10px}
+.project{background:#fbfdff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:13px 0}
+.project h4{font-size:1rem;color:var(--navy);font-weight:800;margin:0 0 7px}
+.project .url{font-size:.83rem;overflow-wrap:anywhere}
+.project p{font-size:.91rem;margin:8px 0;color:#435267}
+.project ul,.job ul{padding-left:19px;margin:8px 0 0}
+.project li,.job li{font-size:.9rem;margin:4px 0;color:#435267}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tag{background:#eaf4fa;color:#205879;border-radius:6px;padding:3px 8px;font-size:.76rem;font-weight:700}
+.edu-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.edu-row:last-child{border:0}.edu-row strong{color:var(--navy)}.edu-year{color:var(--muted);white-space:nowrap;font-size:.88rem}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.simple-card{background:#fbfcfe;border:1px solid var(--line);border-radius:12px;padding:16px}
+.simple-card h4{font-size:.94rem;color:var(--blue);font-weight:800}
+.simple-card p,.simple-card li{font-size:.9rem;color:#435267;margin-bottom:5px}
+a{color:var(--blue)}
+.footer{background:#f7fafc;border-top:1px solid var(--line);padding:16px 54px;color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.actions{max-width:1120px;margin:18px auto;display:flex;justify-content:flex-end;gap:10px}
+@media(max-width:768px){.resume{margin:0;border-radius:0}.hero{padding:34px 24px}.hero h1{font-size:2.1rem}.content{padding:28px 22px}.skill-grid,.two-col{grid-template-columns:1fr}.footer{padding:16px 22px}.job-head{display:block}.date{display:block;margin-top:4px}}
+@media print{@page{size:A4;margin:12mm}body{background:#fff;font-size:10pt}.actions{display:none}.resume{margin:0;max-width:none;box-shadow:none;border-radius:0}.hero{padding:25px 30px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.hero:after{display:none}.content{padding:22px 30px}.section{margin-bottom:22px}.project,.skill,.simple-card{break-inside:avoid}.job{break-inside:avoid}.footer{padding:12px 30px}.section-title{break-after:avoid}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="actions">
+ <button class="btn btn-primary" onclick="window.print()"><i class="bi bi-printer me-2"></i>Print / Save as PDF</button>
+</div>
+<main class="resume">
+<header class="hero">
+ <div class="eyebrow">Professional Resume</div>
+ <h1>Pravin Kashyap</h1>
+ <div class="role">Senior .NET Software Engineer <span class="mx-2">|</span> Technical Lead</div>
+ <div class="contact">
+  <span><i class="bi bi-geo-alt"></i>Raipur, Chhattisgarh, India</span>
+  <a href="tel:+918320150296"><i class="bi bi-telephone"></i>8320150296</a>
+  <a href="mailto:erpravin1987@gmail.com"><i class="bi bi-envelope"></i>erpravin1987@gmail.com</a>
+ </div>
+ <div class="metrics">
+  <div class="metric"><strong>12+ Years</strong> Experience</div>
+  <div class="metric"><strong>.NET</strong> Engineering</div>
+  <div class="metric"><strong>100% Remote</strong> Work Preference</div>
+  <div class="metric"><strong>90 Days</strong> Notice · Negotiable</div>
+ </div>
+</header>
+<div class="content">
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-person-badge"></i>Professional Summary</h2>
+ <div class="summary">
+  <ul>
+   <li>Senior Software Engineer with 12+ years of experience in IT services, IT project management, and developing high-availability web technologies, web-based applications, and mobile application services using .NET technologies across education and logistics domains.</li>
+   <li>Extensive experience in C#, ASP.NET Core, ASP.NET MVC 5, REST APIs, AngularJS, Clean, Layered and Microservices Architecture, Windows Services, Web Services, SQL and MySQL.</li>
+   <li>Proficient in writing and optimizing stored procedures, functions, views, triggers, joins, DDL, DML and complex SQL queries in SQL Server and MySQL. Familiar with Entity Framework and Dapper micro-ORM.</li>
+   <li>Experienced in third-party integrations including logistics web services, UIDAI services (Auth Wrapper, Generic OTP, Generic SMS), payment gateways and SMS gateways.</li>
+   <li>Experience in Vulnerability Assessment and Penetration Testing (VAPT), application maintenance, troubleshooting, query optimization and database/application performance improvement for high-volume enterprise applications.</li>
+   <li>Perform code reviews, resolve defects, analyze customer requirements and provide timely application support and enhancements.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-code-slash"></i>Technical Skills</h2>
+ <div class="skill-grid">
+  <div class="skill"><b>Architecture & Design</b><span>Clean Architecture, Layered Architecture, Repository Pattern, Microservices, RESTful APIs, N-Tier, MVC</span></div>
+  <div class="skill"><b>Programming Languages</b><span>C#, C++, HTML, CSS, JavaScript</span></div>
+  <div class="skill"><b>Frameworks & Backend</b><span>.NET Framework 4.5, ASP.NET Core 3.1–8.0, ASP.NET MVC 5, Entity Framework 6, EF Core</span></div>
+  <div class="skill"><b>Web Technologies</b><span>Angular 20, AngularJS, KnockoutJS, jQuery, Bootstrap, JavaScript</span></div>
+  <div class="skill"><b>Databases & Data Access</b><span>SQL Server 2012/2014, MySQL, PostgreSQL, Dapper, LINQ</span></div>
+  <div class="skill"><b>Tools & Methodologies</b><span>Git, Jira, Agile, CI/CD Pipeline concepts, Hangfire, TeamViewer, Cursor, ChatGPT</span></div>
+  <div class="skill"><b>Engineering Practices</b><span>Application analysis, design, development, testing, performance optimization, VAPT, API integration</span></div>
+  <div class="skill"><b>Platforms</b><span>Windows XP, Windows 2007/8/2010/2011</span></div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-briefcase"></i>Professional Experience</h2>
+ <div class="timeline">
+  <article class="job">
+   <div class="job-head"><div><h3>Programmer Analyst</h3><div class="company">CSM Technology, Raipur</div></div><div class="date">13 Jan 2025 – Present</div></div>
+   <div class="meta">Technology: ASP.NET Core 8, C#, Angular 20, Dapper, MySQL 8, JavaScript, jQuery, Bootstrap · Current designation: Programmer Analyst</div>
+   <div class="project">
+    <h4>LSG Dashboard — Lok Seva Guarantee</h4>
+    <div class="url"><a href="https://lsgdashboard.cgstate.gov.in" target="_blank" rel="noopener">lsgdashboard.cgstate.gov.in</a></div>
+    <div class="tags"><span class="tag">ASP.NET Core 8 API</span><span class="tag">Angular 20</span><span class="tag">C#</span><span class="tag">MySQL 8</span><span class="tag">Bootstrap</span><span class="tag">Team size: 3</span></div>
+    <p>Centralized web-based monitoring system for tracking and analyzing Lok Seva Guarantee schemes across Chhattisgarh. Provides scheme-wise progress reports and analytical dashboards based on monthly, quarterly and yearly data submissions from government departments.</p>
+    <ul><li>Developed and maintained dashboard modules using ASP.NET Core, MySQL and Angular 20.</li><li>Integrated department-wise scheme data through Excel uploads and API-based data integration.</li><li>Designed and optimized database queries, stored procedures and reporting modules for faster data processing.</li></ul>
+   </div>
+   <div class="project">
+    <h4>Atal Monitoring Dashboard</h4>
+    <div class="url"><a href="https://ampdashboard.cgstate.gov.in" target="_blank" rel="noopener">ampdashboard.cgstate.gov.in</a></div>
+    <div class="tags"><span class="tag">ASP.NET Core 8</span><span class="tag">Dapper ORM</span><span class="tag">C#</span><span class="tag">MySQL 8</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">Team size: 5</span></div>
+    <p>Centralized web-based monitoring system developed for tracking and analyzing government schemes across Chhattisgarh, with scheme-wise progress reports and analytical dashboards based on monthly, quarterly and yearly departmental submissions.</p>
+    <ul><li>Developed and maintained dashboard modules using ASP.NET Core and MySQL.</li><li>Integrated department-wise scheme data through Excel uploads and API-based data integration.</li><li>Designed and optimized database queries, stored procedures and reporting modules for faster data processing.</li><li>Implemented dynamic dashboards to display scheme performance based on monthly, quarterly and yearly reports.</li><li>Worked on data validation, API data processing and bulk data handling.</li><li>Resolved application performance issues and optimized complex queries for better response time.</li><li>Developed MIS reports and monitoring dashboards for administrative review and decision-making.</li><li>Coordinated with department teams for data integration and issue resolution.</li></ul>
+   </div>
+   <div class="project">
+    <h4>Atal Monitoring Data Entry Portal</h4>
+    <div class="url"><a href="https://ampdataportal.cgstate.gov.in/" target="_blank" rel="noopener">ampdataportal.cgstate.gov.in</a></div>
+    <div class="tags"><span class="tag">ASP.NET Core 8</span><span class="tag">Dapper ORM</span><span class="tag">C#</span><span class="tag">MySQL 8</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">Team size: 5</span></div>
+    <p>Centralized application for collecting and managing government scheme data from departments across Chhattisgarh. Supports system-generated Excel templates and secure, validated, structured data submission.</p>
+    <ul><li>Developed and maintained the Data Entry Portal using ASP.NET Core and MySQL.</li><li>Implemented Excel template generation with password protection, allowing only designated data-entry fields to be edited.</li><li>Developed Excel upload validation for incorrect Excel format, column-name mismatch, data types and mandatory fields.</li></ul>
+   </div>
+  </article>
+
+  <article class="job">
+   <div class="job-head"><div><h3>Senior Software Engineer</h3><div class="company">Smart Chip Pvt. Ltd. (IDEMIA), Bhopal</div></div><div class="date">05 Mar 2020 – 10 Jan 2025</div></div>
+   <div class="meta">ASP.NET Core 3.1/7, ASP.NET MVC 5, C#, AngularJS, Entity Framework Core, EF6, SQL Server 2014, JavaScript, jQuery</div>
+   <div class="project">
+    <h4>Aadhaar Seva Kendra — UIDAI</h4>
+    <div class="url"><a href="https://ask1.uidai.gov.in" target="_blank" rel="noopener">ask1.uidai.gov.in</a></div>
+    <div class="tags"><span class="tag">ASP.NET Core 3.1 / 7</span><span class="tag">EF Core</span><span class="tag">SQL Server 2014</span><span class="tag">AngularJS</span><span class="tag">Team size: 7</span></div>
+    <p>Citizen/resident appointment management and ASK Centre Operations Management System designed to simplify business processes and improve services for citizens at ASK centres.</p>
+    <ul><li>Designed and developed workflows and interfaces for the AMS portal.</li><li>Worked with C#, .NET Core 3.1 and AngularJS; upgraded the application from .NET Core 3.1 to .NET Core 7 in May 2023.</li><li>Handled end-to-end development, from analysis through production.</li><li>Responsible for Vulnerability Assessment and Penetration Testing (VAPT) audit activities.</li><li>Analyzed the existing system, assessed new customer requirements and proposed suitable implementation approaches.</li></ul>
+   </div>
+   <div class="project">
+    <h4>NTPC Hospital Management System (HMS)</h4>
+    <div class="url"><a href="https://sanjeevani.ntpc.co.in/" target="_blank" rel="noopener">sanjeevani.ntpc.co.in</a></div>
+    <div class="tags"><span class="tag">ASP.NET MVC 5</span><span class="tag">Entity Framework 6</span><span class="tag">SQL Server 2014</span><span class="tag">jQuery</span><span class="tag">Team size: 2</span></div>
+    <p>Hospital Management application used for employee admission and hospital-related workflows.</p>
+    <ul><li>Supported existing employee-enrolment, smart-card creation and card-data reading functionality.</li><li>Provided application support and implemented requested changes in the HMS application.</li><li>Analyzed existing functionality and customer requirements to identify suitable solutions.</li></ul>
+   </div>
+   <div class="project">
+    <h4>E-Parivahan — Madhya Pradesh Transport</h4>
+    <div class="url"><a href="https://eparivahan.mptransport.org/eParivahan/Home/Index" target="_blank" rel="noopener">eparivahan.mptransport.org</a></div>
+    <div class="tags"><span class="tag">ASP.NET MVC 5</span><span class="tag">EF6</span><span class="tag">C#</span><span class="tag">AngularJS</span><span class="tag">SQL Server 2014</span><span class="tag">Team size: 4</span></div>
+    <p>Transport services application providing facilities for Madhya Pradesh driving-licence services.</p>
+    <p><strong>Features:</strong> Apply for Learning Licence, Driving Licence and Duplicate Licence; payment receipt; application-status tracking; rescheduling.</p>
+    <ul><li>Worked on an existing application and created patch tools to provide reports and driving-licence details.</li><li>Integrated third-party logistics web services to synchronize data from RTO (Regional Transport Office).</li><li>Coordinated with clients to clarify queries and provide technical support.</li></ul>
+   </div>
+  </article>
+
+  <article class="job">
+   <div class="job-head"><div><h3>Software Engineer</h3><div class="company">Surevin Infosoft Pvt. Ltd., Bhopal</div></div><div class="date">06 Jul 2018 – 23 Feb 2020</div></div>
+   <div class="meta">ASP.NET MVC 5, .NET Core 2.0, C#, Entity Framework 6, Web API, SQL Server 2014, PostgreSQL, jQuery</div>
+   <div class="project">
+    <h4>PMS — Project Management System</h4>
+    <div class="tags"><span class="tag">ASP.NET MVC 5</span><span class="tag">EF6 Database-First</span><span class="tag">C#</span><span class="tag">SQL Server 2014</span><span class="tag">jQuery DataTables</span><span class="tag">Team size: 6</span></div>
+    <p>Multi-purpose project-management product for task management, project management and ticket generation.</p>
+    <ul><li>Developed company registration, user listing, task creation and task assignment functionality.</li><li>Created WhatsApp-like chat functionality with file-upload support.</li></ul>
+   </div>
+   <div class="project">
+    <h4>Snagtic</h4>
+    <div class="tags"><span class="tag">.NET Core 2.0</span><span class="tag">C#</span><span class="tag">Web API</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">Team size: 2</span></div>
+    <p>Construction-focused product built using Web APIs for Android, iOS and web applications.</p>
+    <ul><li>Implemented JSON-based data requests and responses for client applications.</li><li>Maintained API sessions using JWT tokens.</li></ul>
+   </div>
+  </article>
+
+  <article class="job">
+   <div class="job-head"><div><h3>Software Developer</h3><div class="company">Blue Star Diamond Pvt. Ltd.</div></div><div class="date">14 Nov 2014 – 28 May 2018</div></div>
+   <div class="meta">ASP.NET MVC 5, .NET Framework 4.5, C#, SQL Server 2008 R2, MySQL, JavaScript, jQuery, Bootstrap, LINQ</div>
+   <div class="project">
+    <h4>Company Landing Page</h4>
+    <div class="url"><a href="https://www.bluestardiamonds.com/" target="_blank" rel="noopener">www.bluestardiamonds.com</a></div>
+    <div class="tags"><span class="tag">WordPress 2.0</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">Team size: 1</span></div>
+    <ul><li>Developed the official website using WordPress and hosted it on the server in December 2014.</li><li>Managed content updates, banner design and news flashes.</li></ul>
+   </div>
+   <div class="project">
+    <h4>Admin Panel</h4>
+    <div class="tags"><span class="tag">ASP.NET MVC 5</span><span class="tag">EF6 Database-First</span><span class="tag">SQL Server 2008 R2</span><span class="tag">Bootstrap DataTables</span><span class="tag">Highcharts</span><span class="tag">Team size: 2</span></div>
+    <ul><li>Implemented OTP login through email and mobile; initially used Windows Service and later created SQL Jobs for email and SMS processing.</li><li>Used Bootstrap DataTables to display records on the frontend.</li><li>Built record listings with Excel/PDF export for Employee, Login History, Offer Stone List and Sold records.</li><li>Created dynamic Highcharts reports by year, month, week and day.</li><li>Developed dynamic jQuery tables with pagination.</li><li>Exported designed-stone reports to Excel using EPPlus.</li><li>Exported PDF reports using iTextSharp.</li></ul>
+   </div>
+   <div class="project">
+    <h4>Windows Application</h4>
+    <div class="tags"><span class="tag">ASP.NET MVC 5</span><span class="tag">EF6</span><span class="tag">.NET Framework 4.5</span><span class="tag">SQL Server 2008 R2</span><span class="tag">Team size: 1</span></div>
+    <ul><li>Automated daily OTP emails for user login.</li><li>Sent daily stone-offer emails to reporting users.</li><li>Implemented stone synchronization with Rapnet.</li><li>Fetched auction reports.</li></ul>
+   </div>
+   <div class="project">
+    <h4>Web Services</h4>
+    <div class="tags"><span class="tag">ASP.NET MVC 5</span><span class="tag">C#</span><span class="tag">LINQ</span><span class="tag">SQL Server 2008 R2</span><span class="tag">Team size: 3</span></div>
+    <ul><li>Provided data services for Android, iPad and iPhone mobile applications.</li><li>Implemented HK user stone export.</li><li>Supported place-offer and add-to-cart workflows.</li></ul>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-mortarboard"></i>Education</h2>
+ <div class="edu-row"><div><strong>Bachelor of Engineering — Computer Science Engineering (CSE)</strong><br><span class="text-secondary">Chhattisgarh Swami Vivekanand Technical University (CSVTU)</span></div><div class="edu-year">Jul 2007 – Jun 2012</div></div>
+ <div class="edu-row"><div><strong>Higher Secondary — 12th</strong><br><span class="text-secondary">Ma Jagrani Devi Convent School, Chhattisgarh Board</span></div><div class="edu-year">Jun 2005 – Mar 2006</div></div>
+ <div class="edu-row"><div><strong>10th</strong><br><span class="text-secondary">St. Joseph High School, Chhattisgarh Board</span></div><div class="edu-year">Jun 2003 – Mar 2004</div></div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-journal-code"></i>Internships & Practical Training</h2>
+ <div class="edu-row"><div><strong>FPI MONEY (FINPRO)</strong><br><span class="text-secondary">Borivali West, Mumbai</span></div><div class="edu-year">19 Oct 2013 – 30 Apr 2014</div></div>
+ <div class="edu-row"><div><strong>Rapnet Solution</strong><br><span class="text-secondary">Jogeshwari West, Mumbai</span></div><div class="edu-year">03 May 2014 – 18 Aug 2014</div></div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-kanban"></i>Projects During Training & Internships</h2>
+ <div class="two-col">
+  <div class="simple-card">
+   <h4>E-Commerce Website</h4>
+   <p><strong>Technology:</strong> PHP, MySQL, HTML, jQuery, CSS, AJAX, JavaScript.</p>
+   <p>Created during PHP training in Mumbai as a demonstration project.</p>
+   <ul><li>Login page with session maintenance.</li><li>Product listing, add to cart with duplicate-item avoidance, cart count and logout.</li><li>Cart listing and remove-from-cart functionality.</li><li>Contact Us page with map.</li></ul>
+  </div>
+  <div class="simple-card">
+   <h4>Office CRM</h4>
+   <p><strong>Technology:</strong> PHP, MySQL, HTML, jQuery, CSS, AJAX, JavaScript.</p>
+   <p>Created during internship at Rapnet Solution, Jogeshwari, Mumbai. Developed a form to save office details into an existing application.</p>
+   <ul><li>Office details form.</li><li>Max-length, required, email and numeric validations.</li><li>Displayed validation messages using jQuery toast messages.</li><li>Saved form data into MySQL database.</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><i class="bi bi-stars"></i>Additional Information</h2>
+ <div class="two-col">
+  <div class="simple-card"><h4>Extra-Curricular Activities</h4><ul><li>Participated in school-level sports activities and developed teamwork skills.</li><li>Participated in an inter-college conference and presented on Internet Banking.</li></ul></div>
+  <div class="simple-card"><h4>Hobbies & Learning</h4><p><strong>Hobbies:</strong> Listening to music, playing cricket and swimming.</p><p><strong>Currently learning:</strong> Cursor, AI / Machine Learning and Python.</p></div>
+ </div>
+</section>
+
+<section class="section mb-0">
+ <h2 class="section-title"><i class="bi bi-globe2"></i>Work Preferences</h2>
+ <div class="two-col">
+  <div class="simple-card"><h4>Work Arrangement</h4><p>Seeking 100% permanent remote / work-from-home opportunities.</p></div>
+  <div class="simple-card"><h4>Notice Period</h4><p>Official notice period: 90 days. Early release / joining within 30 days is negotiable, subject to current employer approval.</p></div>
+ </div>
+</section>
+</div>
+<footer class="footer"><span>Pravin Kashyap · Senior .NET Software Engineer</span><span>Designed for digital sharing and A4 print / PDF export</span></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
